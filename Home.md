@@ -9,7 +9,8 @@ The long term goal is to provide a broadly increased combat scope, making violen
 * AI with multiple ranged verbs will aproximate their usefullness and select the most useful ranged verb to use.
 * Colonists that have Ranged Verbs that are not from their Equipment or that have multiple Ranged Verbs will show an additonal Gizmo that allows the player to set which ranged verb they should use in combat (colonists must be drafted to make the selection).
 * Colonists that have Ranged Verbs but do not have any Equipment will display and respect the Toggle Fire-at-Will gizmo.
-* Implements a Bleed Rate stat and Capacity for flesh pawns.
+* Implements a Bleed Rate stat that functions as a modifier.
+
 ## Planned Features
 These features are palnned to be explored and, if possible, added to the framework as it grows. There is no guarentee that a feature listed here will make it into the framework.
 * Make humanoids with the Brawler Trait treat ranged verbs from Apparel and Hediffs the same way they do ranged weapons.
