@@ -11,7 +11,7 @@ The long term goal is to provide a broadly increased combat scope, making violen
 * Colonists that have Ranged Verbs but do not have any Equipment will display and respect the Toggle Fire-at-Will gizmo.
 
 ## Planned Features
-These features are palnned to be explored and, if possible, added to the framework as it grows. There is no guarentee that a feature listed here will make itinto the framework.
+These features are palnned to be explored and, if possible, added to the framework as it grows. There is no guarentee that a feature listed here will make it into the framework.
 * Make humanoids with the Brawler Trait treat ranged verbs from Apparel and Hediffs the same way they do ranged weapons.
 * Allow Ranged Verbs in the Race Definitions to be dependant upon a body part group, in much the same way as race defined Tools.
 * Implement Hediff Groupings, that are made up of multiple hediffs. Once the group is complete (a pawn has all of the hediffs in the group) apply a final hediff with additional features. Removal of a hediff in the group should remove this final hediff.
