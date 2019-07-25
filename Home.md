@@ -14,8 +14,6 @@ The long term goal is to provide a broadly increased combat scope, making violen
 ## Planned Features
 These features are palnned to be explored and, if possible, added to the framework as it grows. There is no guarentee that a feature listed here will make it into the framework.
 * Make humanoids with the Brawler Trait treat ranged verbs from Apparel and Hediffs the same way they do ranged weapons.
-* Make it impossible to force a pawn that is incapable of violence to wear Apparel that contains a Ranged Verb or Recieve surgery that implements a Hediff that contains a Ranged Verb.
-* Prevent a Pawn that is incapable of violence from firing a Race Defined Ranged Verb.
 * Allow Ranged Verbs in the Race Definitions to be dependant upon a body part group, in much the same way as race defined Tools.
 * Implement Hediff Groupings, that are made up of multiple hediffs. Once the group is complete (a pawn has all of the hediffs in the group) apply a final hediff with additional features. Removal of a hediff in the group should remove this final hediff.
 * Implement Smoke-Pop Belts and Shield Belts for Hediffs and Race Definitions.
