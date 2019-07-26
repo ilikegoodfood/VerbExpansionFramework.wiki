@@ -4,7 +4,7 @@ The ranged expansion framework was initially concieved of as a complete re-imple
 The long term goal is to provide a broadly increased combat scope, making violence on the Rim more varied, tactical and exotic, than ever before.
 
 ## Features
-* All types of Pawn, be they animals, colonists, humanoids or mechanoids, will recognise and use Ranged Verbs from Apparel, Equipment, Hediffs and Race Definitions.
+* All types of Pawn, be they animals, colonists, humanoids or mechanoids, will recognise and use Ranged Verbs from Equipment, Hediffs and Race Definitions.
 * If they have any, animals will use Ranged Verbs preferentially when manhunting (as will manhunting humanoids) or when defending their master.
 * AI with multiple ranged verbs will aproximate their usefullness and select the most useful ranged verb to use.
 * Colonists that have Ranged Verbs that are not from their Equipment or that have multiple Ranged Verbs will show an additonal Gizmo that allows the player to set which ranged verb they should use in combat (colonists must be drafted to make the selection).
