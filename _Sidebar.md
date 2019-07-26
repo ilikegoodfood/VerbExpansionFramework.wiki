@@ -1,4 +1,4 @@
-[Home](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki)
+**[Home](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki)**
 
 [Using VEF](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Using-VEF)
 
