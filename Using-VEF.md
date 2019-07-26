@@ -7,7 +7,7 @@ If you do need to load VEF as a dependancy, it must be loaded between Core and t
 ## Modder
 The Verb Expansion Framework does not require you to know or write any C#. Normal use of this mod will only require knowledge of XML.
 
-In order to benefit from it's features, you must make your mod dependant on it, ensuring that VEF is loaded before your mod, but after Core. There is, nor will ever be an .dll only version of this framework.
+In order to benefit from it's features, you must make your mod dependant on it, ensuring that VEF is loaded before your mod, but after Core. There is not, nor will ever be, a .dll only version of this framework.
 
 ## Compatibility
 This mod should be compatible with any mod, so long as it doesn't alter the way that equipment, hediffs or ranged verbs work.
