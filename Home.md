@@ -10,6 +10,7 @@ The long term goal is to provide a broadly increased combat scope, making violen
 * Colonists that have Ranged Verbs that are not from their Equipment or that have multiple Ranged Verbs will show an additonal Gizmo that allows the player to set which ranged verb they should use in combat (colonists must be drafted to make the selection).
 * Colonists that have Ranged Verbs but do not have any Equipment will display and respect the Toggle Fire-at-Will gizmo.
 * All bleeding-capable pawns have their total bleed rate multiplied by the new Bleed Rate Capacity.
+* Implements versions of Explosions, Extinguishers, and Flames that do not trigger camera shake. Provided by [Ogliss](https://github.com/Ogliss).
 
 ## Planned Features
 These features are palnned to be explored and, if possible, added to the framework as it grows. There is no guarentee that a feature listed here will make it into the framework.
