@@ -12,7 +12,7 @@ In order to benefit from it's features, you must make your mod dependant on it, 
 ## Compatibility
 This mod should be compatible with any mod, so long as it doesn't alter the way that equipment, hediffs or ranged verbs work.
 
-Before installing this mod into your precious saved game, load it into your mod-list and attempt to create a new game. Run some basic combat tests, and, if it produces errors that you do not nromally see, report them.
+Before installing this mod into your precious saved game, load it into your mod-list and attempt to create a new game. Run some basic combat tests and if it produces errors that you do not normally see, report them and discontinue use of the framework with that mod-list.
 
 ### Known Incompatibilities
 This framework has only one known incompability (Combat Extended), but is highly likely to be incompatible with any mod that alters how equipment or combat is handled.
