@@ -9,12 +9,12 @@ The long term goal is to provide a broadly increased combat scope, making violen
 * AI with multiple ranged verbs will aproximate their usefullness and select the most useful ranged verb to use.
 * Colonists that have Ranged Verbs that are not from their Equipment or that have multiple Ranged Verbs will show an additonal Gizmo that allows the player to set which ranged verb they should use in combat (colonists must be drafted to make the selection).
 * Colonists that have Ranged Verbs but do not have any Equipment will display and respect the Toggle Fire-at-Will gizmo.
+* Ranged Verbs from Hediffs display all of the appropriate interactions with Brawlers (Unhappy thought, Brawler has Ranged Weapon warning in sidebar, and the Operations 'Add Bill' Menu will display the 'Brawler will be unhappy' for appropriate operations).
 * All bleeding-capable pawns have their total bleed rate multiplied by the new Bleed Rate Capacity.
 * Implements versions of Explosions, Extinguishers, and Flames that do not trigger camera shake. Provided by [Ogliss](https://github.com/Ogliss).
 
 ## Planned Features
 These features are palnned to be explored and, if possible, added to the framework as it grows. There is no guarentee that a feature listed here will make it into the framework.
-* Make humanoids with the Brawler Trait treat ranged verbs from Apparel and Hediffs the same way they do ranged weapons.
 * Allow Ranged Verbs in the Race Definitions to be dependant upon a body part group, in much the same way as race defined Tools.
 * Implement Hediff Groupings, that are made up of multiple hediffs. Once the group is complete (a pawn has all of the hediffs in the group) apply a final hediff with additional features. Removal of a hediff in the group should remove this final hediff.
 * Implement Smoke-Pop Belts and Shield Belts for Hediffs and Race Definitions.
