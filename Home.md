@@ -9,7 +9,7 @@ The long term goal is to provide a broadly increased combat scope, making violen
 * AI with multiple ranged verbs will aproximate their usefullness and select the most useful ranged verb to use.
 * Colonists that have Ranged Verbs that are not from their Equipment or that have multiple Ranged Verbs will show an additonal Gizmo that allows the player to set which ranged verb they should use in combat (colonists must be drafted to make the selection).
 * Colonists that have Ranged Verbs but do not have any Equipment will display and respect the Toggle Fire-at-Will gizmo.
-* Ranged Verbs from Hediffs display all of the appropriate interactions with Brawlers (Unhappy thought, Brawler has Ranged Weapon warning in sidebar, and the Operations 'Add Bill' Menu will display the 'Brawler will be unhappy' for appropriate operations).
+* Ranged Verbs from Hediffs display all of the appropriate interactions with the Brawler Trait (unhappy thought, 'Brawler has Ranged Weapon' warning in sidebar, and the Operations 'Add Bill' Menu will display the 'Brawler will be unhappy' warning for appropriate operations).
 * All bleeding-capable pawns have their total bleed rate multiplied by the new Bleed Rate Capacity.
 * Implements versions of Explosions, Extinguishers, and Flames that do not trigger camera shake. Provided by [Ogliss](https://github.com/Ogliss).
 
