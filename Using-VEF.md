@@ -23,4 +23,4 @@ If you find that VEF is incompatible with your mod list, please report it.
 No. Just no.
 
 This framework does not and will never be compatible with Combat Extended.
-A compatibility patch for CE would be several times larger and far more complicatd than this entire framework. If you really want these features in CE, ask the developers of CE to implement them directly into Combat Extended itself. They are only ones familiar enough with CE's code to manage it.
+A compatibility patch for CE would be several times larger and far more complicated than this entire framework. If you really want these features in CE, ask the developers of CE to implement them directly into Combat Extended itself. They are only ones familiar enough with CE's code to manage it.
