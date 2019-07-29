@@ -107,7 +107,7 @@ To find out what sounds are available in RimWorld itself, look through the verbs
 ```xml
 <forcedMissRadius></forcedMissRadius>
 ```
-`forcedMissRadius` is used to prevent excessive overlap between areas of effect (AoEs) for AoE weapons that fire bursts larger than 1. It is highly recommended to be used in these instances. RimWorld's weapons have this value set slightly smaller than then explosion radius on the projectile.
+`forcedMissRadius` is used to prevent excessive overlap between areas of effect (AoEs) for AoE weapons that fire bursts larger than 1. It is highly recommended to be used in these instances. RimWorld's weapons have this value set slightly smaller than then explosion radius on the projectile. Do not use it if the projectile is not explosive.
 
 ```xml
 <spawnDef></spawnDef>
