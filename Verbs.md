@@ -57,3 +57,16 @@ Verbs with `hasStandardCommand` that are attached to a pawn's equipment can be u
 <onlyManualCast></onlyManualCast>
 ```
 Verbs with `onlyManualCast` will not be used by your colonists unless you specifically tell them to shoot it at a given target. This is highly recommended for any verb that is only usable once (`Verb_Spawn` if attached to a piece of equipment, or `Verb_ShootOneUse` if attached to a piece of equipment or Hediff).
+
+```xml
+<warmupTime></warmupTime>
+```
+`warmupTime` specifies, in seconds, the amount of time it takes a pawn to fire a burst from first aquiring a target. All RimWorld verbs use it.
+
+```xml
+<soundCast></soundCast>
+<soundCastTail></soundCastTail>
+<soundAiming></soundAiming>
+```
+These three define the sounds that are played when the verb fires a projectile, the sound that fasedes after the shots, and the sound that plays while aiming the weapon respectively. `soundAiming` is not normally used.
+To find out what sounds are available in RimWorld itself, look through the verbs provided as part of the weapon definitions, or [download the official assets sources from the Ludeon Forums](https://ludeon.com/forums/index.php?topic=2325.0).
