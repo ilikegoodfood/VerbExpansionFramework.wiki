@@ -27,3 +27,28 @@ Other types of specialized verbs exist, but are not useful for the creation of n
 <label></label>
 ```
 `label` is the string used to display the name of the thing to the player in game. The label should be written entirely in small leters, and with spaces. It is not used in RimWorld itself, as there is no way to see a verb's label, but VEF makes use of it for custom labeling of the verb gizmo.
+
+```xml
+<minRange></minRange>
+```
+`minRange` is a float that specifies the minimum distance that the verb's user must be from the target in order to use the verb on it. This is highly recommended for area of effect (AoE) weapons such as grenades, molatovs and rocket launchers that would otherwise kill the user.
+
+```xml
+<range></range>
+```
+`range` is the maximum range of the verb. It cannot be used on a traget that is further away from the verb's user than this distance. Make sure you define it corectly.
+
+```xml
+<burstShotCount></burstShotCount>
+```
+`burstShotCount` is the number of individual projectiles that are created when the verb is used. It has a default value of 1.
+
+```xml
+<ticksBetweenBurstShots></ticksBetweenBurstShots>
+```
+`ticksBetweenBurstShots` specifies the delay that occurs between each individual shot of a burst being fired. It is only necessary if the `burstShotCount`is greater than 1, and it is defined in ticks. Each tick is 1/60th of a second. It is possible to use demical values of ticks.
+
+```xml
+<hasStandardCommand></hasStandardCommand>
+```
+Verbs with `hasStandardCommand` that are attached to a pawn's equipment can be used through the equipment button. It is only relevent to equipment, not to verbs from Hediffs or race definitions. Since it has no default value, it is imperrative that it be included in verbs that are attached to equipment.
