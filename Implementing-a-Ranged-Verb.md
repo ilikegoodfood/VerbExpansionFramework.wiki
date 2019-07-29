@@ -7,7 +7,9 @@ Within RimWorlds code, attack options are defined as one of two broadly related 
 
 ## Defining a Verb
 In order to function, verbs must have a certain set of properties defined in XML. Most of these values have reasonable defaults, meanign that you do not need to declare the property's.
+
 The most commonly altered properties and their values can be seen by examining the verbs in RimWorld itself. All of these verbs are attached to the game's weapons and can be found by navigating to the game's mods folder. From there, go into Core/ThingDefs_Misc/Weapons and view the XML files in any text editor.
+
 **This is the code that amkes RimWorld run. It is vitally important that you do not change anything in these files!**
 
 ### Verb Properties
