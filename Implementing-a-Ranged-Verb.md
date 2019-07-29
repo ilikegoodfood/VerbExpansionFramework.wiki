@@ -1,4 +1,3 @@
-# Implementing a Ranged Verb
 If you are already familiar with modding RimWorld in XML, implementing a new hediff or race definition with a ranged verb is very easy. The definitions are defined in almost exactly the same way that they are within weapons. 
 * The accuracy values must be specified inside of the ranged verb. weapons specify them seperately.
 * If adding a ranged verb to an animal, remeber that their accuracy is not modified by the shooting skill. This may require you to raise or lower the accuracy of the verb to get the desired result.
