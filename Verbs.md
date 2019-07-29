@@ -52,3 +52,8 @@ Other types of specialized verbs exist, but are not useful for the creation of n
 <hasStandardCommand></hasStandardCommand>
 ```
 Verbs with `hasStandardCommand` that are attached to a pawn's equipment can be used through the equipment button. It is only relevent to equipment, not to verbs from Hediffs or race definitions. Since it has no default value, it is imperrative that it be included in verbs that are attached to equipment.
+
+```xml
+<onlyManualCast></onlyManualCast>
+```
+Verbs with `onlyManualCast` will not be used by your colonists unless you specifically tell them to shoot it at a given target. This is highly recommended for any verb that is only usable once (`Verb_Spawn` if attached to a piece of equipment, or `Verb_ShootOneUse` if attached to a piece of equipment or Hediff).
