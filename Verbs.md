@@ -18,3 +18,6 @@ This is a list of the most important tags, some of their possible values, and th
 <verbClass></verbClass>
 ```
 verbClass tells RimWorld which behaviour set the verb should have. There are only a small set of options:
+* `Verb_Shoot` is used by most weapons. It is used to make a shot that is repeatable.
+* `Verb_ShootOneUse` ise used by certain rocket launchers and other once-use pieces of equipment. Once fired, it destroyes the Heddiff or equipment that was used to fire it. Race definitions should use `Verb_Shoot` instead.
+* `Verb_Spawn`is not used by any item in RimWorld. It allows you to set a ThingDef as an entity to be spawned when the piece of equipment is used, and then it destroys that piece of equipment. If used on Hediffs or race definitions, it can be used an endless number of times.
