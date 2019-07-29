@@ -1,4 +1,11 @@
-# Implementing a Ranged Verb
+# What is a Verb?
+Within RimWorlds code, attack options are defined as one of two broadly related entities.
+
+1. Tools are attack options that can only be used in melee combat. These options can be defined in the base code of RimWorld for equipment, Hediffs and race definitions. They are selected from at random during melee fights, and cannot be seected or controlled by the player.
+2. Verbs are ranged attack options. Every time a pawn fires a gun in RimWorld, they are using the verb that is defined by their equipment. While it is possible to add verbs to Hediffs and race definitions, RimWorld's base code does not provide any means of detecting or choosing between these verbs.
+
+***
+
 If you are already familiar with modding RimWorld in xml, implementing a new hediff or race definition with a ranged verb is very easy. The definitions are defined in almost exactly the same way that they are within weapons. 
 * The accuracy values must be specified inside of the ranged verb. weapons specify them seperately.
 * If adding a ranged verb to an animal, remeber that their accuracy is not modified by the shooting skill. This may require you to raise or lower the accuracy of the verb to get the desired result.
@@ -40,3 +47,4 @@ At the root level of your ThingDef for your creature, add the verbs block. Each 
 <RaceDef>
 </RaceDef>
 ```
+***
