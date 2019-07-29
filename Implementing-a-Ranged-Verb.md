@@ -1,10 +1,17 @@
-# What is a Verb?
+# Implementing a Ranged Verb
+## What is a Verb?
 Within RimWorlds code, attack options are defined as one of two broadly related entities.
 
 1. Tools are attack options that can only be used in melee combat. These options can be defined in the base code of RimWorld for equipment, Hediffs and race definitions. They are selected from at random during melee fights, and cannot be seected or controlled by the player.
 2. Verbs are ranged attack options. Every time a pawn fires a gun in RimWorld, they are using the verb that is defined by their equipment. While it is possible to add verbs to Hediffs and race definitions, RimWorld's base code does not provide any means of detecting or choosing between these verbs. The Verb Expansion Framework provides a means of viewing, sleecting from and using these different verb sources.
 
 ## Defining a Verb
+In order to function, verbs must have a certain set of properties defined in XML. Most of these values have reasonable defaults, meanign that you do not need to declare the property's.
+The most commonly altered properties and their values can be seen by examining the verbs in RimWorld itself. All of these verbs are attached to the game's weapons and can be found by navigating to the game's mods folder. From there, go into Core/ThingDefs_Misc/Weapons and view the XML files in any text editor.
+**This is the code that amkes RimWorld run. It is vitally important that you do not change anything in these files!**
+
+### Verb Properties
+The full list of verb properties, their default vvalues, and what they mean are defined for you here:
 
 ***
 
