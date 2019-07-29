@@ -12,4 +12,9 @@ The most commonly altered properties and their values can be seen by examining t
 **This is the code that amkes RimWorld run. It is vitally important that you do not change anything in these files!**
 
 ### Verb Properties
-The full list of verb properties, their default vvalues, and what they mean are defined for you here:
+This is a list of the most important tags, some of their possible values, and their uses.
+
+```xml
+<verbClass></verbClass>
+```
+verbClass tells RimWorld which behaviour set the verb should have. There are only a small set of options:
