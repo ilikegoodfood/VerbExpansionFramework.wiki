@@ -39,6 +39,14 @@ Other types of specialized verbs exist, but are not useful for the creation of n
 `range` is the maximum range of the verb. It cannot be used on a traget that is further away from the verb's user than this distance. Make sure you define it corectly.
 
 ```xml
+<accuracyTouch></accuracyTouch>
+<accuracyShort></accuracyShort>
+<accuracyMedium></accuracyMedium>
+<accuracyLong></accuracyLong>
+```
+These four values specify the accuracy of the weapon at different ranges. Touch is almost but not quite melee range. These four values need to be set to a decimal figure between 0 (will always miss) and 1 (will always hit).
+
+```xml
 <burstShotCount></burstShotCount>
 ```
 `burstShotCount` is the number of individual projectiles that are created when the verb is used. It has a default value of 1.
@@ -64,17 +72,9 @@ Verbs with `onlyManualCast` will not be used by your colonists unless you specif
 `warmupTime` specifies, in seconds, the amount of time it takes a pawn to fire a burst from first aquiring a target. All RimWorld verbs use it.
 
 ```xml
-<soundCast></soundCast>
-<soundCastTail></soundCastTail>
-<soundAiming></soundAiming>
+<defaultProjectile></defaultProjectile>
 ```
-These three define the sounds that are played when the verb fires a projectile, the sound that fasedes after the shots, and the sound that plays while aiming the weapon respectively. `soundAiming` is not normally used.
-To find out what sounds are available in RimWorld itself, look through the verbs provided as part of the weapon definitions, or [download the official assets sources from the Ludeon Forums](https://ludeon.com/forums/index.php?topic=2325.0).
-
-```xml
-<muzzleFlashScale></muzzleFlashScale>
-```
-`muzzleFlashScale` is an optional multiplier for the size of the muzzle flash. It can be used to increase the size of teh muzzle flash for very high-power weapons, or reduce it for very low-power, or non-gun weapons.
+`defaultProjectile` is the projectile defName of the projectile that verb will fire. Without it, any verb that creates a projectile will not work.
 
 ```xml
 <ai_IsWeapon></ai_IsWeapon>
@@ -92,11 +92,24 @@ To find out what sounds are available in RimWorld itself, look through the verbs
 `ai_AvoidFriendlyFireRadius` is only necessary for weapons with an area of effect (AoE), such as grenades, molotiovs, or rocket launchers. It tells the AI how much space should be between the target of the verb and the nearest friendly creature or person. Without it, colonists and invaders alike will blast eachother with it with no regards to friendly fire.
 
 ```xml
-<defaultProjectile></defaultProjectile>
+<soundCast></soundCast>
+<soundCastTail></soundCastTail>
+<soundAiming></soundAiming>
 ```
-`defaultProjectile` is the projectile defName of the projectile that verb will fire. Without it, any verb that creates a projectile will not work.
+These three define the sounds that are played when the verb fires a projectile, the sound that fasedes after the shots, and the sound that plays while aiming the weapon respectively. `soundAiming` is not normally used.
+To find out what sounds are available in RimWorld itself, look through the verbs provided as part of the weapon definitions, or [download the official assets sources from the Ludeon Forums](https://ludeon.com/forums/index.php?topic=2325.0).
+
+```xml
+<muzzleFlashScale></muzzleFlashScale>
+```
+`muzzleFlashScale` is an optional multiplier for the size of the muzzle flash. It can be used to increase the size of teh muzzle flash for very high-power weapons, or reduce it for very low-power, or non-gun weapons.
 
 ```xml
 <forcedMissRadius></forcedMissRadius>
 ```
 `forcedMissRadius` is used to prevent excessive overlap between areas of effect (AoEs) for AoE weapons that fire bursts larger than 1. It is highly recommended to be used in these instances. RimWorld's weapons have this value set slightly smaller than then explosion radius on the projectile.
+
+```xml
+<spawnDef></spawnDef>
+```
+`spawnDef` is only used for verbs of the `Verb_Spawn` class. It specifies the ThingDEf that should be spawned when the verb is used.
