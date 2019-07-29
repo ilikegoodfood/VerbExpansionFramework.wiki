@@ -4,7 +4,7 @@
 
 [Verbs](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Verbs)
 
-[Implementing a Ranged Verb](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Implementing-a-Ranged-Verb)
+[Attaching a Ranged Verb](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Attaching-a-Ranged-Verb)
 
 [Bleed Rate Capacity](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Bleed-Rate-Capacity)
 
