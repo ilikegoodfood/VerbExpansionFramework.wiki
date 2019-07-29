@@ -1,5 +1,5 @@
 ## What is a Verb?
-Within RimWorlds code, attack options are defined as one of two broadly related entities.
+Within RimWorld's code, attack options are defined as one of two broadly related entities.
 
 1. Tools are attack options that can only be used in melee combat. These options can be defined in the base code of RimWorld for equipment, Hediffs and race definitions. They are selected from at random during melee fights, and cannot be seected or controlled by the player.
 2. Verbs are ranged attack options. Every time a pawn fires a gun in RimWorld, they are using the verb that is defined by their equipment. While it is possible to add verbs to Hediffs and race definitions, RimWorld's base code does not provide any means of detecting or choosing between these verbs. The Verb Expansion Framework provides a means of viewing, sleecting from and using these different verb sources.
@@ -70,3 +70,28 @@ Verbs with `onlyManualCast` will not be used by your colonists unless you specif
 ```
 These three define the sounds that are played when the verb fires a projectile, the sound that fasedes after the shots, and the sound that plays while aiming the weapon respectively. `soundAiming` is not normally used.
 To find out what sounds are available in RimWorld itself, look through the verbs provided as part of the weapon definitions, or [download the official assets sources from the Ludeon Forums](https://ludeon.com/forums/index.php?topic=2325.0).
+
+```xml
+<muzzleFlashScale></muzzleFlashScale>
+```
+`muzzleFlashScale` is an optional multiplier for the size of the muzzle flash. It can be used to increase the size of teh muzzle flash for very high-power weapons, or reduce it for very low-power, or non-gun weapons.
+
+```xml
+<ai_IsWeapon></ai_IsWeapon>
+```
+`ai_IsWeapon` is true by default. It enables the AI to use the weapon in combat against other entities. If the verb is not suitable for combat, set this to `false`.
+
+```xml
+<ai_IsBuildingDestroyer></ai_IsBuildingDestroyer>
+```
+`ai_IsBuildingDestroyer` lets the AI know that weapon is good at and should be used to destroy buildings. Certain types of enemy will spawn with weapons with this property.
+
+```xml
+<ai_AvoidFriendlyFireRadius></ai_AvoidFriendlyFireRadius>
+```
+`ai_AvoidFriendlyFireRadius` is only necessary for weapons with an area of effect (AoE), such as grenades, molotiovs, or rocket launchers. It tells the AI how much space should be between the target of the verb and the nearest friendly creature or person. Without it, colonists and invaders alike will blast eachother with it with no regards to friendly fire.
+
+```xml
+<defaultProjectile></defaultProjectile>
+```
+`defaultProjectile` is the projectile defName of the projectile that verb will fire. Without it, any verb that creates a projectile will not work.
