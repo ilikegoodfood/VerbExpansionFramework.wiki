@@ -1,4 +1,3 @@
-# Using VEF
 ## Player
 The Verb Expansion Framework does not come with any additional content, only utilities for other mods to add content. You will only need to load VEF as a dependancy for another mod.
 
