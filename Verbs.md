@@ -56,8 +56,9 @@ Each race contains a ThingDef and a PawnKindDef. For the purposes of adding a ve
     </verbs>
     <!--Contents of ThingDef-->
 </ThingDef>
-<RaceDef>
-</RaceDef>
+<PawnKindDef>
+    <!--Contents of PawnKindDef-->
+</PawnKindDef>
 ```
 
 ## Defining a Verb
