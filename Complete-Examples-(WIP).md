@@ -8,28 +8,38 @@ This example uses xpath to add a ranged verb to the ThingDef for Humans. The ver
 <?xml version="1.0" encoding="utf-8" ?>
 
 <Patch>
-	<Operation Class="PatchOperationAdd">
-		<xpath>/Defs/ThingDef[defName = "Human"]</xpath>
-		<value>
-			<verbs>
-				<li>
-					<verbClass>Verb_Shoot</verbClass>
-					<!-- The accuracy values are defined inside of the verb definition -->
-					<accuracyTouch>0.7</accuracyTouch>
-					<accuracyShort>0.8</accuracyShort>
-					<accuracyMedium>0.9</accuracyMedium>
-					<accuracyLong>0.85</accuracyLong>
-					<hasStandardCommand>true</hasStandardCommand>
-					<defaultProjectile>Bullet_Revolver</defaultProjectile>
-					<warmupTime>0.3</warmupTime>
-					<burstShotCount>1</burstShotCount>
-					<range>25.9</range>
-					<soundCast>ChargeLance_Fire</soundCast>
-					<soundCastTail>GunTail_Light</soundCastTail>
-					<muzzleFlashScale>12</muzzleFlashScale>
-				</li>
-			</verbs>
-		</value>
+	<Operation Class="PatchOperationSequence">
+		<success>Normal</success>
+		<operations>
+			<!-- == This patch adds the revolver's ranged = -->
+			<!-- ==== verb to the ThingDef that defines === -->
+			<!-- ================= humans ================= -->
+			<li Class="PatchOperationAdd">
+				<xpath>/Defs/ThingDef[defName = "Human"]</xpath>
+				<value>
+					<verbs>
+						<li>
+							<!-- == Values that would normally be defined = -->
+							<!-- ==== in <statBases /> must instead be ==== -->
+							<!-- ======= defined inside of the verb. ====== -->
+							<verbClass>Verb_Shoot</verbClass>
+							<AccuracyTouch>0.80</AccuracyTouch>
+							<AccuracyShort>0.75</AccuracyShort>
+							<AccuracyMedium>0.45</AccuracyMedium>
+							<AccuracyLong>0.35</AccuracyLong>
+							<RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+							<hasStandardCommand>true</hasStandardCommand>
+							<defaultProjectile>Bullet_Revolver</defaultProjectile>
+							<warmupTime>0.3</warmupTime>
+							<range>25.9</range>
+							<soundCast>Shot_Revolver</soundCast>
+							<soundCastTail>GunTail_Light</soundCastTail>
+							<muzzleFlashScale>9</muzzleFlashScale>
+						</li>
+					</verbs>
+				</value>
+			</li>
+		</operations>
 	</Operation>
 </Patch>
 ```
