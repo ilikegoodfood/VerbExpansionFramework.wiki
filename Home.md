@@ -19,3 +19,8 @@ These features are palnned to be explored and, if possible, added to the framewo
 * Implement Hediff Groupings, that are made up of multiple hediffs. Once the group is complete (a pawn has all of the hediffs in the group) apply a final hediff with additional features. Removal of a hediff in the group should remove this final hediff.
 * Implement Smoke-Pop Belts and Shield Belts for Hediffs and Race Definitions.
 * Implement new Verb Types, including Point-Blank Area of Effect Weapons, Filth-Producing Weapons (i.e. glue launchers, webbing or toxic dust), and Spawn sub-unit as attack (i.e. mechanoids that attack by spawning robo-bombs).
+
+## Compatibility
+This framework should be compatible with most mods. It may have functionaility conflicts with other mods or frameworks that effect how verbs are defined or selected (such as dual wielding mods). If you find an incompatibility, please report it to me via the Ludeon Forums Thread or Steam release page.
+
+This mod is not compatible with Combat Extended, nor will it ever be. Making this framework compatible with CE would require a far larger and more complex framework than it already is. If you want these features in CE, ask the developers of CE to put implement them directly, as they are the best situated to achieve the desired result.
