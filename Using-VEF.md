@@ -1,7 +1,7 @@
 ## Player
 The Verb Expansion Framework does not come with any additional content, only utilities for other mods to add content. You will only need to load VEF as a dependancy for another mod.
 
-If you do need to load VEF as a dependancy, it must be loaded between Core and the all mods that are dependant on it. I would reccommend placing it high up in the load order, among the other frameworks, such as HugsLibs and JecsTools.
+If you do need to load VEF as a dependancy, it must be loaded between Core and the all mods that are dependant on it. I would recommend placing it high up in the load order, among the other frameworks, such as HugsLibs and JecsTools.
 
 ## Modder
 The Verb Expansion Framework does not require you to know or write any C#. Normal use of this mod will only require knowledge of XML.
