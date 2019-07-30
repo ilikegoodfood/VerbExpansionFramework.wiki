@@ -4,10 +4,66 @@ Within RimWorld's code, attack options are defined as one of two broadly related
 1. Tools are attack options that can only be used in melee combat. These options can be defined in the base code of RimWorld for equipment, Hediffs and race definitions. They are selected from at random during melee fights, and cannot be seected or controlled by the player.
 2. Verbs are ranged attack options. Every time a pawn fires a gun in RimWorld, they are using the verb that is defined by their equipment. While it is possible to add verbs to Hediffs and race definitions, RimWorld's base code does not provide any means of detecting or choosing between these verbs. The Verb Expansion Framework provides a means of viewing, selecting from and using these different verb sources.
 
+## Placing a Verb
+Before defining the verb, yu need to know where to put the definition that you are building. This differs slightly between equipment, Hediffs, and race definitions.
+
+### Equipment
+Since there are so many examples of equipment already avialbale, this section will not cover them in detail. Instead, we recommend that you take a look at the weapons provided by RimWorld. All of these weapons and can be found by navigating to the game's mods folder. From there, go into Core/Defs/ThingDefs_Misc/Weapons and view the XML files in any text editor.
+
+**This is the code that amkes RimWorld run. It is vitally important that you do not change anything in these files!**
+
+### HediffDefs
+Health conditions, inlcuding infections, prostethics and wounds, are defined by HediffDefs. RimWorld's HediffDefs can be found by navigating to the game's mods folder. From there, go into Core/Defs/HediffDefs and view the XML files in any text editor.
+
+**This is the code that amkes RimWorld run. It is vitally important that you do not change anything in these files!**
+
+To attach a verb to a Hediff, you need to use the comp `HediffCompProperties_VerbGiver`. This comp needs to be added into the root of the HediffDef according to the structure shown below.
+
+**This is a placement guide, not functioning code. Do not just copy and paste it.**
+```xml
+<HediffDef>
+    <!--Contents of HediffDef-->
+    <comps>
+        <!--Contents of comps-->
+        <li Class="HediffCompProperties_VerbGiver">
+            <verbs>
+                <li>
+                    <!--Contents of Verb-->
+                </li>
+            </verbs>
+        </li>
+        <!--Contents of comps-->
+    </comps>
+    <!--Contents of HediffDef-->
+</HediffDef>
+```
+
+### Race Definitions
+RimWorld's core race definitions can be found by navigating to the game's mods folder. From there, go into Core/Defs/ThinDefs_Races and view the XML files in any text editor.
+
+**This is the code that amkes RimWorld run. It is vitally important that you do not change anything in these files!**
+
+Each race contains a ThingDef and a PawnKindDef. For the purposes of adding a verb, we only need to concern ourselves with the ThingDef. within the root of the definition, you need to add the Verbs according to the structure shown below.
+
+**This is a placement guide, not functioning code. Do not just copy and paste it.**
+```xml
+<ThingDef>
+    <!--Contents of ThingDef-->
+    <verbs>
+        <li>
+            <!--Contents of Verb-->
+        </li>
+    </verbs>
+    <!--Contents of ThingDef-->
+</ThingDef>
+<RaceDef>
+</RaceDef>
+```
+
 ## Defining a Verb
 In order to function, verbs must have a certain set of properties defined in XML. Most of these values have reasonable defaults, meanign that you do not need to declare the property's.
 
-The most commonly altered properties and their values can be seen by examining the verbs in RimWorld itself. All of these verbs are attached to the game's weapons and can be found by navigating to the game's mods folder. From there, go into Core/ThingDefs_Misc/Weapons and view the XML files in any text editor.
+The most commonly altered properties and their values can be seen by examining the verbs in RimWorld itself. All of these verbs are attached to the game's weapons and can be found by navigating to the game's mods folder. From there, go into Core/Defs/ThingDefs_Misc/Weapons and view the XML files in any text editor.
 
 **This is the code that amkes RimWorld run. It is vitally important that you do not change anything in these files!**
 
