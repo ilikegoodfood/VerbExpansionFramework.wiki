@@ -1,5 +1,5 @@
 # Verb Expansion Framework
-The ranged expansion framework was initially concieved of as a complete re-implementation of the [Range Animal Framework](https://ludeon.com/forums/index.php?topic=38290.0). This initial release has succeeded in that goal, along with a handful of other enhancements.
+The Verb Expansion Framework was initially concieved of as a complete re-implementation of the [Range Animal Framework](https://ludeon.com/forums/index.php?topic=38290.0). This initial release has succeeded in that goal, along with a handful of other enhancements.
 
 The long term goal is to provide a broadly increased combat scope, making violence on the Rim more varied, tactical and exotic, than ever before.
 
