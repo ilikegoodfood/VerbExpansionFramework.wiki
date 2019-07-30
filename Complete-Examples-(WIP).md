@@ -76,7 +76,7 @@ The following Hediff contains a complete example of a venom that negatively effe
 # Verbs
 The files in this framwork include a complete set of examples for adding to race definitions and hediffs. These examples are commented-out so that they do not appear in game. They are also provided here, along with some notes.
 
-## Adding a Ranged Verb to an Existing Animal (xpath)
+## Adding a Ranged Verb to an Existing Race Definition (xpath)
 This example uses xpath to add a ranged verb to the ThingDef for Humans. The verb added is a clone of the one used by the Core Revolver. It is included in the mod [here](https://github.com/ilikegoodfood/VerbExpansionFramework/blob/master/Verb%20Expansion%20Framework%20(1.0)/Examples/ExamplePatches.xml).
 
 ```xml
@@ -113,4 +113,41 @@ This example uses xpath to add a ranged verb to the ThingDef for Humans. The ver
 			</li>
 		</operations>
 	</Operation>
+```
+
+## Creating a Hediff as a Verb Source
+This example describes the HediffDef of a body-mounted cannon. It shares many properties with the Sniper Rifle, including bullet and sound effects. It is included in the mod [here](https://github.com/ilikegoodfood/VerbExpansionFramework/blob/master/Verb%20Expansion%20Framework%20(1.0)/Examples/HediffDefs/Hediffs_TestingAddedParts.xml).
+
+```xml
+	<HediffDef ParentName="AddedBodyPartBase">
+		<defName>TestBodyMountedCannon</defName>
+		<label>test body mounted cannon</label>
+		<labelNoun>a body mounted cannon</labelNoun>
+		<comps>
+		    <li Class="HediffCompProperties_VerbGiver">
+				<verbs>
+					<li>
+						<verbClass>Verb_Shoot</verbClass>
+						<accuracyTouch>0.7</accuracyTouch>
+						<accuracyShort>0.8</accuracyShort>
+						<accuracyMedium>0.9</accuracyMedium>
+						<accuracyLong>0.85</accuracyLong>
+						<hasStandardCommand>true</hasStandardCommand>
+						<defaultProjectile>Bullet_SniperRifle</defaultProjectile>
+						<warmupTime>3</warmupTime>
+						<range>44.9</range>
+						<soundCast>Shot_SniperRifle</soundCast>
+						<soundCastTail>GunTail_Heavy</soundCastTail>
+						<muzzleFlashScale>9</muzzleFlashScale>
+					</li>
+				</verbs>
+		    </li>
+		</comps>
+		<addedPartProps>
+			<solid>true</solid>
+			<partEfficiency>1</partEfficiency>
+			<betterThanNatural>true</betterThanNatural>
+		</addedPartProps>
+		<spawnThingOnRemoved>TestBodyMountedCannon</spawnThingOnRemoved>
+    </HediffDef>
 ```
