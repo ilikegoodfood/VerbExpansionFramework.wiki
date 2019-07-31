@@ -116,7 +116,7 @@ These four values specify the accuracy of the weapon at different ranges. Touch 
 ```xml
 <hasStandardCommand></hasStandardCommand>
 ```
-Verbs with `hasStandardCommand` that are attached to a pawn's equipment can be used through the equipment button. It is only relevent to equipment, not to verbs from Hediffs or race definitions. Since it has no default value, it is imperrative that it be included in verbs that are attached to equipment.
+Verbs with `hasStandardCommand` that are attached to a pawn's equipment can be used through the equipment and verb buttons. Since it has no default value, it is imperrative that it be included in verbs that are attached to equipment.
 
 ```xml
 <onlyManualCast></onlyManualCast>
@@ -127,6 +127,11 @@ Verbs with `onlyManualCast` will not be used by your colonists unless you specif
 <warmupTime></warmupTime>
 ```
 `warmupTime` specifies, in seconds, the amount of time it takes a pawn to fire a burst from first aquiring a target. All RimWorld verbs use it.
+
+```xml
+<defaultCooldownTime></defaultCooldownTime>
+```
+`defaultCooldownTime` is the direct verb version of `RangedWeapon_Cooldown`. All verbs that are not attached to equipment should have a `defaultColdownTime`.
 
 ```xml
 <defaultProjectile></defaultProjectile>
