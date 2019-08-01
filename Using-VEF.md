@@ -9,6 +9,7 @@ The Verb Expansion Framework does not require you to know or write any C#. Norma
 In order to benefit from it's features, you must make your mod dependant on it, ensuring that VEF is loaded before your mod, but after Core. There is not, nor will ever be, a .dll-only version of this framework.
 
 ## Compatibility
+* Compatible with the Range Animal Framework (updating one mod to VEF will no longer break the mod-list).
 * Compatible with roolo's [Dual Wield](https://steamcommunity.com/sharedfiles/filedetails/?id=1628211313&searchtext=Dual+Wield)
 
 This mod should be compatible with any mod, so long as it doesn't alter the way that equipment, hediffs or ranged verbs work.
