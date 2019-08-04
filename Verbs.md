@@ -5,7 +5,7 @@ Within RimWorld's code, attack options are defined as one of two broadly related
 2. Verbs are ranged attack options. Every time a pawn fires a gun in RimWorld, they are using the verb that is defined by their equipment. While it is possible to add verbs to Hediffs and race definitions, RimWorld's base code does not provide any means of detecting or choosing between these verbs. The Verb Expansion Framework provides a means of viewing, selecting from and using these different verb sources.
 
 ## Placing a Verb
-Before defining the verb, yu need to know where to put the definition that you are building. This differs slightly between equipment, Hediffs, and race definitions.
+Before defining the verb, you need to know where to put the definition that you are building. This differs slightly between equipment, Hediffs, and race definitions.
 
 ### Equipment
 Since there are so many examples of equipment already avialbale, this section will not cover them in detail. Instead, we recommend that you take a look at the weapons provided by RimWorld. All of these weapons and can be found by navigating to the game's mods folder. From there, go into Core/Defs/ThingDefs_Misc/Weapons and view the XML files in any text editor.
@@ -43,7 +43,7 @@ RimWorld's core race definitions can be found by navigating to the game's mods f
 
 **This is the code that amkes RimWorld run. It is vitally important that you do not change anything in these files!**
 
-Each race contains a ThingDef and a PawnKindDef. For the purposes of adding a verb, we only need to concern ourselves with the ThingDef. within the root of the definition, you need to add the Verbs according to the structure shown below.
+Each race contains a ThingDef and a PawnKindDef. For the purposes of adding a verb, we only need to concern ourselves with the ThingDef. Within the root of the definition, you need to add the Verbs according to the structure shown below.
 
 **This is a placement guide, not functioning code. Do not just copy and paste it.**
 ```xml
