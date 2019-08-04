@@ -9,20 +9,29 @@ The Verb Expansion Framework does not require you to know or write any C#. Norma
 In order to benefit from it's features, you must make your mod dependant on it, ensuring that VEF is loaded before your mod, but after Core. There is not, nor will ever be, a .dll-only version of this framework.
 
 ## Compatibility
-* Compatible with the Range Animal Framework (updating one mod to VEF will no longer break the mod-list).
+* Compatible with the [Range Animal Framework](https://ludeon.com/forums/index.php?topic=38290.0) (updating one mod to VEF will no longer break the mod-list).
 * Compatible with roolo's [Dual Wield](https://steamcommunity.com/sharedfiles/filedetails/?id=1628211313&searchtext=Dual+Wield)
+* PArtil Compatibility with [Combat Extended](https://ludeon.com/forums/index.php?topic=33461.0). See below for deatils.
 
 This mod should be compatible with any mod, so long as it doesn't alter the way that equipment, hediffs or ranged verbs work.
 
 Before installing this mod into your precious saved game, load it into your mod-list and attempt to create a new game. Run some basic combat tests and if it produces errors that you do not normally see, report them and discontinue use of the framework with that mod-list.
 
 ### Known Incompatibilities
-This framework has only one known incompability (Combat Extended), but is highly likely to be incompatible with any mod that alters how equipment or combat is handled.
+This framework has no known incompability, but is highly likely to be incompatible with any mod that alters how equipment or combat is handled.
 
 If you find that VEF is incompatible with your mod list, please report it.
 
-### Combat Extended
-No. Just no.
+## Combat Extended Compatibiltiy (Partial)
+Due to the way that combat extended is coded, it is not possiblke to fully implement multiple verbs on a single pawn. As such, VEF disables a wide variety of its own features when combined with Combat Extended in order to minimise possible conflicts.
 
-This framework is not and will never be compatible with Combat Extended.
-A compatibility patch for CE would be several times larger and far more complicated than this entire framework. If you really want these features in CE, ask the developers of CE to implement them directly into Combat Extended itself. They are only ones familiar enough with CE's code to manage it.
+Short of rewriting Combat Extended, which I am not interested in doing, I cannot provide true compatibility.
+
+### One Verb per Pawn
+Combat Extended can only handle one verb per pawn. If a pawn is a tool user (can use equipment), such as a humanoid or mechanoid, **do not under any circumstances** grant it a ranged verb by anything other than it's primary equipment.
+
+### No Hediff Verbs
+To ensure that it is not possible to accidentally give a pawn a second ranged verb during gameplay, VEF will not use ranged verbs from Hediffs while Combat Extended is enabled.
+
+### Race Verbs
+Race defined verbs for animals work, but as mentioned above, they must not be placed on a pawn that is capable of using tools.
