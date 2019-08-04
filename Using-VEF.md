@@ -11,7 +11,7 @@ In order to benefit from it's features, you must make your mod dependant on it, 
 ## Compatibility
 * Compatible with the [Range Animal Framework](https://ludeon.com/forums/index.php?topic=38290.0) (updating one mod to VEF will no longer break the mod-list).
 * Compatible with roolo's [Dual Wield](https://steamcommunity.com/sharedfiles/filedetails/?id=1628211313&searchtext=Dual+Wield)
-* Partil Compatibility with [Combat Extended](https://ludeon.com/forums/index.php?topic=33461.0). See below for deatils.
+* Partial Compatibility with [Combat Extended](https://ludeon.com/forums/index.php?topic=33461.0). See below for deatils.
 
 This mod should be compatible with any mod, so long as it doesn't alter the way that equipment, hediffs or ranged verbs work.
 
