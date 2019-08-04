@@ -8,8 +8,8 @@
 
 [Bleed Rate Capacity](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Bleed-Rate-Capacity)
 
-[Smokepop Defense](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Smokepop-Defense)
-
 [Camera Shake Free Explosions, Extinguishers and Fire](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Camera-Shake-Free-Explosions,-Extinguishers-and-Fire)
+
+[Smokepop Defense](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Smokepop-Defense)
 
 [Complete Examples](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Complete-Examples-(WIP))
