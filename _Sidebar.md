@@ -13,3 +13,5 @@
 [Smokepop Defense](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Smokepop-Defense)
 
 [Complete Examples](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Complete-Examples-(WIP))
+
+[Additional Resources](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Additional-Resources)
