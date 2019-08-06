@@ -18,9 +18,14 @@ This mod should be compatible with any mod, so long as it doesn't alter the way 
 Before installing this mod into your precious saved game, load it into your mod-list and attempt to create a new game. Run some basic combat tests and if it produces errors that you do not normally see, report them and discontinue use of the framework with that mod-list.
 
 ### Known Incompatibilities
-This framework has no known incompability, but is highly likely to be incompatible with any mod that alters how equipment or combat is handled.
+This framework has one known incompability, but is highly likely to be incompatible with any mod that alters how equipment or combat is handled.
 
 If you find that VEF is incompatible with your mod list, please report it.
+
+* Elite Bionics Framework by Victorial1024
+Due to the current way that RimWorld is coded, it is computationally impossible (and I asked Brrainz himself to confirm this) to provide a mod-compatible means for hediffs, or any other run-time effect, to edit the maximum health of an individual body part (whole body effects are possible). As such, this framework is and will continue to be incompatible with many mods. **It should not exist and it certainly should not be used.**
+
+If Tynan restructures the way that body part maximum health is accessed, then you can be asured that VEF will implement these features, but not before.
 
 ### Combat Extended Compatibiltiy (Partial)
 Due to the way that combat extended is coded, it is not possiblke to fully implement multiple verbs on a single pawn. As such, VEF disables a wide variety of its own features when combined with Combat Extended in order to minimise possible conflicts.
