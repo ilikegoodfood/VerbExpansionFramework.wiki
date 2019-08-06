@@ -1,3 +1,0 @@
-These are shoutouts to resources and frameworks that may help to provide additional functionality to your mods. Unless otherwise specified, I am not associated with these works.
-
-* Hediffs that effect the health Values of specific body parts are implemented by the [Elite Bionics Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1665403571), developed by Vectorial1028. If you want this feature in your mod, go subscribe and rate their mod (workshop page also provides github links).
