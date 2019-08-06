@@ -23,6 +23,7 @@ This framework has one known incompability, but is highly likely to be incompati
 If you find that VEF is incompatible with your mod list, please report it.
 
 * Elite Bionics Framework by Victorial1024
+
 Due to the current way that RimWorld is coded, it is computationally impossible (and I asked Brrainz himself to confirm this) to provide a mod-compatible means for hediffs, or any other run-time effect, to edit the maximum health of an individual body part (whole body effects are possible). As such, this framework is and will continue to be incompatible with many mods. **It should not exist and it certainly should not be used.**
 
 If Tynan restructures the way that body part maximum health is accessed, then you can be asured that VEF will implement these features, but not before.
