@@ -1,4 +1,7 @@
-# Bleed Rate Capacity
+# Capacities and Comps
+The Verb Expansion Framework is not limited to Verbs. It also introduces a variety of new Capacities, HediffComps and ThingComp that allow for greater scope when designing races and Hediffs.
+
+## Bleed Rate Capacity
 The following Hediff contains a complete example of a venom that negatively effects (increases) the bleed rate of pawns using the BleedRate Capacity. It can be found in the mod [here](https://github.com/ilikegoodfood/VerbExpansionFramework/blob/master/Verb%20Expansion%20Framework%20(1.0)/Examples/HediffDefs/Hediffs_TestingVenom.xml).
 
 ```xml
@@ -70,6 +73,30 @@ The following Hediff contains a complete example of a venom that negatively effe
 				</capMods>
 			</li>
 		</stages>
+	</HediffDef>
+```
+
+## SmokepopDefense
+The Smokepop Defense is a pair of Hediff and Thing Comps that can be used to give a Hediff or a race defintion a self-recharging smokepopbelt.
+
+### HediffComp
+
+```xml
+	<HediffDef ParentName="AddedBodyPartBase">
+		<defName>TestSmokeGenerator</defName>
+		<label>test smoke generator</label>
+		<labelNoun>an implantible smoke generator for personal defense</labelNoun>
+		<defaultLabelColor>(0.65, 0.3, 0.9)</defaultLabelColor>
+		<comps>
+			<li Class="VerbExpansionFramework.VEF_HediffCompProperties_SmokepopDefense">
+				<rechargeTime>13</rechargeTime>
+				<smokeRadius>4</smokeRadius>
+			</li>
+		</comps>
+		<addedPartProps>
+			<solid>true</solid>
+			<partEfficiency>0.9</partEfficiency>
+		</addedPartProps>
 	</HediffDef>
 ```
 
