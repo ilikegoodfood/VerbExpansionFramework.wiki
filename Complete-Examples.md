@@ -1,3 +1,6 @@
+| --------- | --------- |
+| [Capacities and Comps](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Complete-Examples#capacities-and-comps) | [Verbs](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Complete-Examples#verbs) |
+
 # Capacities and Comps
 The Verb Expansion Framework is not limited to Verbs. It also introduces a variety of new Capacities, HediffComps and ThingComp that allow for greater scope when designing races and Hediffs.
 
