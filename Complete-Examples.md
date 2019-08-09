@@ -1,4 +1,4 @@
-|  |  |
+| Coumn 1 | Column 2 |
 | --------- | --------- |
 | [Capacities and Comps](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Complete-Examples#capacities-and-comps) | [Verbs](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Complete-Examples#verbs) |
 
