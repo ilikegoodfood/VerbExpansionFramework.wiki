@@ -13,7 +13,7 @@ BodyPartDef Health * baseHealthScale
 ```
 A human, with a baseHealthScale of 1 has the same health as defined in the BodyPartDef (30 in the case of an arm or leg). An elephant, with a baseHealthScale of 3.6 has 3.6 times the health as defined in the BodyPartDef (108 in the case of a leg).
 
-### BodyPart Speciifc Modifiers
+### BodyPart Specific Modifiers
 Due to the current way that RimWorld is coded, it is computationally impossible to provide a mod-compatible means for hediffs, or any other run-time effect, to edit the maximum health of an individual body part.
 
 ### Whole-Body Effects
