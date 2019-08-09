@@ -12,4 +12,4 @@
 
 [Smokepop Defense](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Smokepop-Defense)
 
-[Complete Examples](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Complete-Examples-(WIP))
+[Complete Examples](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Complete-Examples)
