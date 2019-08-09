@@ -10,7 +10,7 @@ RimWorld's core race definitions can be found by navigating to the game's mods f
 The health of the BodyPart is then displayed to the player as:
 ```
 BodyPartDef Health * baseHealthScale
-``
+```
 A human, with a baseHealthScale of 1 has the same health as defined in the BodyPartDef (30 in the case of an arm or leg). An elephant, with a baseHealthScale of 3.6 has 3.6 times the health as defined in the BodyPartDef (108 in the case of a leg).
 
 ### BodyPart Speciifc Modifiers
