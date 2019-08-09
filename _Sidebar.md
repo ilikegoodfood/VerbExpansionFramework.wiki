@@ -10,6 +10,8 @@
 
 ### [Camera Shake Free Explosions, Extinguishers and Fire](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Camera-Shake-Free-Explosions,-Extinguishers-and-Fire)
 
+### [Health Modifiers](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Health-Modifiers)
+
 ### [Smokepop Defense](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Smokepop-Defense)
 
 ## [Complete Examples](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Complete-Examples)
