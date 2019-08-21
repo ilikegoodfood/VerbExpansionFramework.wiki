@@ -1,4 +1,4 @@
-The buttons that appear along the bottom edge of the screen with context-specific commandss such as the draft and combat commands that appear when a colonist is selected, are known as Gizmos.
+The buttons that appear along the bottom edge of the screen with context-specific commands, such as the draft and combat commands that appear when a colonist is selected, are known as Gizmos.
 
 ## Equipment Gizmo
 RimWorld's default attack Gizmo works as normal under most circumstances. Pressing this button will, if the pawn has a ranged weapon, switch their current ranged verb to match the first Primary verb defined on the weapon's ThingDef.
