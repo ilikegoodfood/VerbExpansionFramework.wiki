@@ -13,7 +13,7 @@ The long term goal is to provide a broadly increased combat scope, making violen
 * All bleeding-capable pawns have their total bleed rate multiplied by the new Bleed Rate Capacity.
 * Implements versions of Explosions, Extinguishers, and Flames that do not trigger camera shake. Created by BadDog, sma342, Mehni, Erdelf and [Ogliss](https://github.com/Ogliss). Maintained and provided by [Ogliss](https://github.com/Ogliss).
 * Implements HediffComp and ThingComp versions of Smokepop Belt.
-* Implements HediffComp HealthModifier.
+* Implements HediffComp HealthModifier (Legacy) and Health Capacities.
 
 ## Planned Features
 These features are palnned to be explored and, if possible, added to the framework as it grows. There is no guarentee that a feature listed here will make it into the framework.
