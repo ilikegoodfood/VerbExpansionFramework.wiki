@@ -11,7 +11,7 @@ The long term goal is to provide a broadly increased combat scope, making violen
 * Colonists that have Ranged Verbs but do not have any Equipment will display and respect the Toggle Fire-at-Will gizmo.
 * Ranged Verbs from Hediffs display all of the appropriate interactions with the Brawler Trait (unhappy thought, 'Brawler has Ranged Weapon' warning in sidebar, and the Operations 'Add Bill' Menu will display the 'Brawler will be unhappy' warning for appropriate operations).
 * All bleeding-capable pawns have their total bleed rate multiplied by the new Bleed Rate Capacity.
-* Implements versions of Explosions, Extinguishers, and Flames that do not trigger camera shake. Provided by [Ogliss](https://github.com/Ogliss).
+* Implements versions of Explosions, Extinguishers, and Flames that do not trigger camera shake. Created by BadDog, sma342, Mehni, Erdelf and [Ogliss](https://github.com/Ogliss).
 * Implements HediffComp and ThingComp versions of Smokepop Belt.
 * Implements HediffComp HealthModifier.
 
