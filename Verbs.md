@@ -84,6 +84,7 @@ Other types of specialized verbs exist, but are not useful for the creation of n
 <label></label>
 ```
 `label` is the string used to display the name of the thing to the player in game. The label should be written entirely in small leters, and with spaces. It is not used in RimWorld itself, as there is no way to see a verb's label, but VEF makes use of it for custom labeling of the verb gizmo.
+This label must also be created inside of the LanguageData for your verb's label to be visible for all types of verb source.
 
 ```xml
 <minRange></minRange>
