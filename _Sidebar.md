@@ -12,6 +12,8 @@
 
 ### [Health Modifiers](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Health-Modifiers)
 
+### [HediffSets](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/HediffSets)
+
 ### [Smokepop Defense](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Smokepop-Defense)
 
 ## [Complete Examples](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Complete-Examples)
