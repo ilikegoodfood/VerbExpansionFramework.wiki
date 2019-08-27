@@ -235,6 +235,7 @@ This example uses xpath to add a ranged verb to the ThingDef for Humans. The ver
 							<!-- ==== in <statBases /> must instead be ==== -->
 							<!-- ======= defined inside of the verb. ====== -->
 							<verbClass>Verb_Shoot</verbClass>
+							<label>bio-shot<label>
 							<accuracyTouch>0.80</accuracyTouch>
 							<accuracyShort>0.75</accuracyShort>
 							<accuracyMedium>0.45</accuracyMedium>
@@ -267,6 +268,7 @@ This example describes the HediffDef of a body-mounted cannon. It shares many pr
 				<verbs>
 					<li>
 						<verbClass>Verb_Shoot</verbClass>
+						<label>test body mounted cannon</label>
 						<accuracyTouch>0.7</accuracyTouch>
 						<accuracyShort>0.8</accuracyShort>
 						<accuracyMedium>0.9</accuracyMedium>
