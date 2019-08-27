@@ -6,6 +6,8 @@
 
 ## [Verbs](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Verbs)
 
+### [New Verb Classes](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/New-Verb-Classes)
+
 ### [Bleed Rate Capacity](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Bleed-Rate-Capacity)
 
 ### [Camera Shake Free Explosions, Extinguishers and Fire](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Camera-Shake-Free-Explosions,-Extinguishers-and-Fire)
