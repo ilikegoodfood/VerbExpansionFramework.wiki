@@ -14,3 +14,9 @@ The HediffSetDef stores the information required to create and manage the Hediff
 		</hediffParts>
 	</VerbExpansionFramework.VEF_HediffSetDef>
 ```
+
+All fields are required for the HediffSetDef to function. `setHediff` and `setHediffIncomplete` both require the defName of the hediffs that should be applied if the HediffSet is complete, or incomplete respectively.
+
+The list of hediffParts also requires the defNames of the hediffs that make up the set. Each of these hediff must have an instance of `VEF_HediffCompProperties_HediffSet`.
+
+## VEF_HediffComp_HediffSet
