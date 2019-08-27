@@ -235,7 +235,7 @@ This example uses xpath to add a ranged verb to the ThingDef for Humans. The ver
 							<!-- ==== in <statBases /> must instead be ==== -->
 							<!-- ======= defined inside of the verb. ====== -->
 							<verbClass>Verb_Shoot</verbClass>
-							<label>bio-shot<label>
+							<label>bio-shot</label>
 							<accuracyTouch>0.80</accuracyTouch>
 							<accuracyShort>0.75</accuracyShort>
 							<accuracyMedium>0.45</accuracyMedium>
