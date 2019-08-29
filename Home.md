@@ -11,13 +11,13 @@ The long term goal is to provide a broadly increased combat scope, making violen
 * Colonists that have Ranged Verbs but do not have any Equipment will display and respect the Toggle Fire-at-Will gizmo.
 * Ranged Verbs from Hediffs display all of the appropriate interactions with the Brawler Trait (unhappy thought, 'Brawler has Ranged Weapon' warning in sidebar, and the Operations 'Add Bill' Menu will display the 'Brawler will be unhappy' warning for appropriate operations).
 * All bleeding-capable pawns have their total bleed rate multiplied by the new Bleed Rate Capacity.
+* Implements Verb_ShootBody, which modifies the damage dealt based on the body size of the pawn using the verb.
 * Implements versions of Explosions, Extinguishers, and Flames that do not trigger camera shake. Created by BadDog, sma342, Mehni, Erdelf and [Ogliss](https://github.com/Ogliss). Maintained and provided by [Ogliss](https://github.com/Ogliss).
 * Implements HediffComp and ThingComp versions of Smokepop Belt.
 * Implements HediffComp HealthModifier (Legacy) and Health Capacities.
+* Implements HediffSets, allowing you to lock powerful bonuses or penalties behind multiple prerequisite hediffs.
 
 ## Planned Features
 These features are palnned to be explored and, if possible, added to the framework as it grows. There is no guarentee that a feature listed here will make it into the framework.
 * Allow Ranged Verbs in the Race Definitions to be dependant upon a body part group, in much the same way as race defined Tools.
-* Implement Hediff Groupings, that are made up of multiple hediffs. Once the group is complete (a pawn has all of the hediffs in the group) apply a final hediff with additional features. Removal of a hediff in the group should remove this final hediff.
-* Implement Shield Belts for Hediffs and Race Definitions.
 * Implement new Verb Types, including Point-Blank Area of Effect Weapons, Filth-Producing Weapons (i.e. glue launchers, webbing or toxic dust), and Spawn sub-unit as attack (i.e. mechanoids that attack by spawning robo-bombs).
