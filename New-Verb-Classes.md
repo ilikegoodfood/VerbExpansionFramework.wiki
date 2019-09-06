@@ -24,6 +24,8 @@ If unsure of how this corrolates to attaching a verb to a def, see Verbs.
 
 When defining a verb inside tehe Verbs list, each verb is it's own list item (marked as `<li></li>`). By default, the list item is of the Verse.VerbProperties Class. In order to use the VEF_VerbProperties_Explode class, you msut assign a class as in the follwoing structural example:
 
+**This is a placement guide, not functioning code. Do not just copy and paste it.**
+
 ```xml
             <verbs>
                 <li Class="VerbExpansionFramework.VEF_VerbProperties_Explode">
