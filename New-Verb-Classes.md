@@ -16,11 +16,13 @@ All three of these verb classes allow for the creation of point-blank explosions
 
 `VEF_Verb_SelfDestruct`damages all entities within the explosion radius and always kills the pawn or turret that used the verb.
 
+**At this time, the Verb Expnasion Framework is only able to provide UI textures for these verb classes if the verb is attached to a piece of equipment (a weapon).**
+
 ### VEF_VerbProperties_Explode
 All three of these verb classes also require the use of an expanded set of verb properties. `VEF_VerbProperties_Explode` provides a number of required and optional fields, specifcially to fascilitate explosions that do not require projectiles.
 
 #### Attaching a Verb with VEF_VerbProperties_Explode
-If unsure of how this corrolates to attaching a verb to a def, see Verbs.
+If unsure of how this corrolates to attaching a verb to a def, see [Verbs](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Verbs).
 
 When defining a verb inside tehe Verbs list, each verb is it's own list item (marked as `<li></li>`). By default, the list item is of the Verse.VerbProperties Class. In order to use the VEF_VerbProperties_Explode class, you msut assign a class as in the follwoing structural example:
 
