@@ -10,11 +10,11 @@ weaponDamageMultiplier + ((baseBodySize - 1) * 0.5)
 ## VEF_Verb_Explode, VEF_Verb_ExplodeSafe, VEF_Verb_SelfDestruct
 All three of these verb classes allow for the creation of point-blank explosions, centred on the pawn.
 
-`VEF_Verb_Explode` damages all entities within the explosion radius, inlcuding the pawn or turret that used the verb.
+`VEF_Verb_Explode` damages all entities within the explosion radius, inlcuding the verb's user.
 
-`VEF_Verb_ExplodeSafe` damages all entities within the explosion radius, excluding the tile that the pawn or turret that used the verb is standing in. This ensures that the pawn or turret is not harmed when it uses the verb.
+`VEF_Verb_ExplodeSafe` damages all entities within the explosion radius, excluding the tile that the verb's user is in. This ensures that the verb's user is not harmed when it uses the verb.
 
-`VEF_Verb_SelfDestruct`damages all entities within the explosion radius and always kills the pawn or turret that used the verb.
+`VEF_Verb_SelfDestruct`damages all entities within the explosion radius and always kills the verb's user.
 
 **At this time, the Verb Expnasion Framework is only able to provide UI textures for these verb classes if the verb is attached to a piece of equipment (a weapon).**
 
@@ -24,7 +24,7 @@ All three of these verb classes also require the use of an expanded set of verb 
 #### Attaching a Verb with VEF_VerbProperties_Explode
 If unsure of how this corrolates to attaching a verb to a def, see [Verbs](https://github.com/ilikegoodfood/VerbExpansionFramework/wiki/Verbs).
 
-When defining a verb inside tehe Verbs list, each verb is it's own list item (marked as `<li></li>`). By default, the list item is of the Verse.VerbProperties Class. In order to use the VEF_VerbProperties_Explode class, you msut assign a class as in the follwoing structural example:
+When defining a verb inside tehe Verbs list, each verb is it's own list item (marked as `<li></li>`). By default, the list item is of the Verse.VerbProperties Class. In order to use the VEF_VerbProperties_Explode class, you must assign a class as shown in the follwoing structural example:
 
 **This is a placement guide, not functioning code. Do not just copy and paste it.**
 
