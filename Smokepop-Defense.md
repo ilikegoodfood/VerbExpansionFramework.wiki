@@ -19,6 +19,7 @@ To attach a Smokepop Defense, you need to use the comp `VerbExpansionFramework.V
         <li Class="VerbExpansionFramework.VEF_HediffCompProperties_SmokepopDefense">
             <rechargeTime></rechargeTime>
             <smokeRadius></smokeRadius>
+            <smokepopSound></smokepopSound>
         </li>
         <!--Contents of comps-->
     </comps>
@@ -41,6 +42,7 @@ Each race contains a ThingDef and a PawnKindDef. For the purposes of adding a co
         <li Class="VerbExpansionFramework.VEF_ThingCompProperties_SmokepopDefense">
             <rechargeTime></rechargeTime>
             <smokeRadius></smokeRadius>
+            <smokepopSound></smokepopSound>
         </li>
     </comps>
     <!--Contents of ThingDef-->
@@ -62,3 +64,8 @@ Both `VerbExpansionFramework.VEF_HediffCompProperties_SmokepopDefense` and `Verb
 <smokeRadius></smokeRadius>
 ```
 `smokeRadius` is the radius of the circle of smoke that will be produced by the comp when triggered. Each creature will use its own version of this value, accurate to within 10%. This ensures that there is some barely noticable variation between instances of the hediff or creature.
+
+```xml
+<smokepopSound></smokepopSound>
+```
+`smokepopSound` is an otional field that contains the defName of the SoundDef that is played when the smokepopDefense triggers.
