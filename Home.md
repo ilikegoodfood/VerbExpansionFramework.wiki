@@ -3,6 +3,11 @@ The Verb Expansion Framework was initially concieved of as a complete re-impleme
 
 The long term goal is to provide a broadly increased combat scope, making violence on the Rim more varied, tactical and exotic, than ever before.
 
+## Public Service Announcement
+Work on a completely refactored Verb Expansion Framework 2.0 is likely to commence soon(TM).
+Soon looks like some time next month Please remember thatit will take considerable time to developel this release, especially with the new changes Tynana has implemented in the code-base.
+It will  not be released by myself as I am handing VEF off Erdelf, an increadibly skilled and dedicated RimWorld modder.
+
 ## Features
 * All types of Pawn, be they animals, colonists, humanoids or mechanoids, will recognise and use Ranged Verbs from Equipment, Hediffs and Race Definitions.
 * If they have any, animals will use Ranged Verbs preferentially when manhunting (as will manhunting humanoids) or when defending their master.
